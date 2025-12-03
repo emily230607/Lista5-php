@@ -6,7 +6,7 @@
     <title>Exercicio 7</title>
 </head>
 <body>
-    <p>Digite um número para gerar a sua tabuada:</p>
+    <p>Digite um número</p>
 
     <form method="POST">
         <label for="num">Número: </label>
